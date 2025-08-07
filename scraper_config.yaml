@@ -1,0 +1,28 @@
+sites:
+  leroy_merlin:
+    base_url: "https://www.leroymerlin.fr"
+    categories:
+      tiles: "/recherche?query=carreaux"
+      sinks: "/recherche?query=évier"
+      toilets: "/recherche?query=toilettes"
+      paint: "/recherche?query=painture"
+      vanities: "/recherche?query=vanités"
+      showers: "/recherche?query=douche"
+  castorama:
+    base_url: "https://www.castorama.fr"
+    categories:
+      tiles: "/recherche?query=carreaux"
+      sinks: "/recherche?query=évier"
+      toilets: "/recherche?query=toilettes"
+      paint: "/recherche?query=painture"
+      vanities: "/recherche?query=vanités"
+      showers: "/recherche?query=douche"
+  manomano:
+    base_url: "https://www.manomano.fr"
+    categories:
+      tiles: "/recherche?query=carreaux"
+      sinks: "/recherche?query=évier"
+      toilets: "/recherche?query=toilettes"
+      paint: "/recherche?query=painture"
+      vanities: "/recherche?query=vanités"
+      showers: "/recherche?query=douche"
